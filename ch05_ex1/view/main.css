@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+.header-hr, .footer-hr {
+    border: none;
+    border-top: 3px solid #000; /* Đậm hơn */
+    width: 60%; /* Ngắn hơn nữa */
+    margin: 10px auto; /* Canh giữa */
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.container {
+    display: flex;
+    width: 800px;
+    justify-content: center;
+}
+
+aside {
+    width: 200px;
+    text-align: left;
+    padding-right: 20px;
+}
+
+aside h1 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    border-bottom: none; /* Xóa gạch chân */
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+aside li {
+    margin-bottom: 5px;
+}
+
+aside a {
+    text-decoration: none;
+    color: blue;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+section {
+    width: 400px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+section h1 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    border-bottom: none; /* Xóa gạch chân */
+}
+
+section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+section a {
+    text-decoration: none;
+    color: blue;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+.product-detail p {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    color: #666;
+}
